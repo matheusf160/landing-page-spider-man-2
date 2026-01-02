@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+background-image: url(imagens/97e9f5fa6e50c185d249956c6f198a2652a9217e69a59ecd.avif ) ;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+height: 100vh;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size: 14px;
+}
+#area-cabeçalho{
+    background-color: black;
+    padding: 12px;
+   margin-bottom: 12px;
+    width: 100%;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+.adicionais{
+    float: right;
+    padding: 8px;
+    margin-right: 80px;
+}
+a{
+    padding-right: 30px;
+    text-decoration: none;
+    color: white;
+}
+a:link,a:visited{
+color: rgb(252, 237, 237);
+}
+a:hover{
+    background-color: black;
+    color: red;
+}
+
+P{
+    color: white;
+    font-size: 10px;
+}
+button{
+    background-color: rgb(180, 6, 6);
+    color:white;
+    border: 1px solid white;
+    height: 50px;
+    padding: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#area-principal{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    float: left;
+    padding-top: 110px;
+    padding-left: 110px;
+    font-size: 20px;
+
+
+}
